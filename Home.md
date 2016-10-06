@@ -36,21 +36,33 @@ Each Flow is exported to a JSON file in it's folder. If you can read JSON, you c
 
 ## Some Examples: 
 `PS> Get-HomeyFlows  | Where-Object { $_.title -eq "StopMic" }`
+
 `PS> Get-HomeyFlows  | Where-Object { $_.broken -eq $true } | ConvertTo-Json |  ConvertFrom-Json | FT -Property id, title, broken`
 
 `PS C:\Homey> Get-HomeyFlows  | Where-Object { $_.title -eq "New Flow" }  `
 
 `Key        Value                               `
+
 `---        -----                               `
+
 `id         a13f6703-a770-4620-8c93-4ea7e824b6b5`
+
 `title      New Flow                            `
+
 `enabled    True                                `
+
 `folder     False                               `
+
 `order      11                                  `
+
 `broken     False                               `
+
 `trigger    False                               `
+
 `conditions {}                                  `
+
 `actions    {}                                  `
+
 `PS> Remove-HomeyFlow  -ID  "a13f6703-a770-4620-8c93-4ea7e824b6b5"`
 
 
@@ -64,11 +76,11 @@ The Creator of the App and Athom are not responsible!!
 
 ## FAQ:
 
-Q: What does this App do? A: Nothing (yet)! It shows this Page to tel you How to user HomeyPSCLI / PowerShell end provides the downloads of the two files.
-Q: So I download the psm1/psd1 files from Github and follow this instructions, will that work? A: Yes that should work! 
-Q: Why should I install this app? A: I like to inform you in the notification center to update you scripts next time I update the app. Maybe the next version  will support auto updating so you only have to update the scripts yourself once...
-Q: I have an other question..... :smiley:   A: See you on the forum: https://forum.athom.com/*** 
-Q: I have found a bug / a feature request!  A: See you on GitHub https://github.com/Dijker/nu.dijker.HomeyPSCLI/issues
+1. Q: What does this App do? A: Nothing (yet)! It shows this Page to tel you How to user HomeyPSCLI / PowerShell end provides the downloads of the two files.
+2. Q: So I download the psm1/psd1 files from Github and follow this instructions, will that work? A: Yes that should work! 
+3. Q: Why should I install this app? A: I like to inform you in the notification center to update you scripts next time I update the app. Maybe the next version  will support auto updating so you only have to update the scripts yourself once...
+4. Q: I have an other question..... :smiley:   A: See you on the forum: https://forum.athom.com/*** 
+5. Q: I have found a bug / a feature request!  A: See you on GitHub https://github.com/Dijker/nu.dijker.HomeyPSCLI/issues
 
  
 ## Version History:
