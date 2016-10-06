@@ -32,7 +32,8 @@ To export as much info from Homey I could find to the Export path defined with C
 `PS> Export-HomeyConfig`
 
 Look at the files and folder structure after running this command.
-Each Flow is exported to a JSON file in it's folder. If you can read JSON, you can document all flows in seconds and review older or lost flows and configurations.  
+Each Flow is exported to a JSON file in it's folder. If you can read JSON, you can document all flows in seconds and review older or lost flows and configurations.
+ 
 
 
 ## Some Examples: 
