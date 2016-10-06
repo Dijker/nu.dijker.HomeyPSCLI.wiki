@@ -11,6 +11,7 @@ it should look like:
 `...WindowsPowerShell\Modules\HomeyPSCLI\HomeyPSCLI.psd1`
 
 Get your Bearer token from the Browser and your CloudID from: Homey Settings System
+
 Initialize the PowerShell CLI for Homey
 
 Open your PowerShell or PowerShell ISE, and load the module:
