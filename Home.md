@@ -5,6 +5,7 @@
 Download below the Powershell Module files to manage Homey from your Windows PowerShell Command Line
 Create a folder "HomeyPSCLI" below the Modules folder and place both files in that folder (something like C:\Users\username\Documents\WindowsPowerShell\Modules)
 it should look like:
+
 `...WindowsPowerShell\Modules\HomeyPSCLI\HomeyPSCLI.psm1`
 
 `...WindowsPowerShell\Modules\HomeyPSCLI\HomeyPSCLI.psd1`
