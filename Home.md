@@ -1,15 +1,5 @@
 # PowerShell CLI for Homey
 
-
-
-Download below the Powershell Module files to manage Homey from your Windows PowerShell Command Line
-Create a folder "HomeyPSCLI" below the Modules folder and place both files in that folder (something like C:\Users\username\Documents\WindowsPowerShell\Modules)
-it should look like:
-
-`...WindowsPowerShell\Modules\HomeyPSCLI\HomeyPSCLI.psm1`
-
-`...WindowsPowerShell\Modules\HomeyPSCLI\HomeyPSCLI.psd1`
-
 Get your Bearer token from the Browser and your CloudID from: Homey Settings System
 
 Initialize the PowerShell CLI for Homey
@@ -21,6 +11,8 @@ Open your PowerShell or PowerShell ISE, and load the module:
 Connect to Homey:
 
 `PS> Connect-Homey -Bearer "Deaf001000bad1000effe000hace000215c001" -CloudID "Deaf010bad10effe0hace021" -ExportPath "C:\Homey\Backup" -WriteConfig`
+or 
+`PS> Connect-Homey -Bearer "Deaf001000bad1000effe000hace000215c001" -IP "192.168.12.34" -ExportPath "C:\Homey\Backup" -WriteConfig`
 
 `PS> Get-HomeyPendingUpdate -Verbose -InstallPendingUpdate`
 
