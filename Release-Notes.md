@@ -1,4 +1,4 @@
-# Version History:
+# Release Notes:
 
 0.0.3 First published version (20161009) 
 * Submitted to the Athom App store (https://apps.athom.com/)
