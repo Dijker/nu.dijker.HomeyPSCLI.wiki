@@ -1,9 +1,20 @@
 # Release Notes:
 
-0.0.5 Not yet released 
-* Added  Get-HomeyReboot [-Verbose]
-* Tested Updateing Homey to 0.10.5 
-* ....
+0.0.5 Various fixes and new functions (20161109) [Submitted]
+
+* Fixed bug where Export would hang / take long
+* Export only new information to existing ExportPath (incremental export, if JSON file is not changed no new duplicate files are created)
+
+New Commandleds:
+* Get-HomeyReboot -Verbose
+* Read-HomeyRFuC [-F433] [-F868] [[-FilePath] <String>] [-Append] [[-Timeout] <Int16>] [<CommonParameters>]
+* Debug-HomeyAppVariableUsage [[-ApplicationName] <string>]
+
+Example:
+- Debug-HomeyAppVariableUsage "nl.bevlogenheid.countdown"
+- Debug-HomeyAppVariableUsage "net.i-dev.betterlogic"
+
+(Thanks to MartijnDeRhoter) 
 
 0.0.4 Various fixes version (20161012) First Published in the App Store
 * First Run works without Hanging
