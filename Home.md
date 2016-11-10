@@ -74,7 +74,7 @@ The Creator of the App and Athom are not responsible!!
 1. Q: What does this App do? A: Nothing (yet)! It shows this Page to tel you How to user HomeyPSCLI / PowerShell end provides the downloads of the two files.
 2. Q: So I download the psm1/psd1 files from Github and follow this instructions, will that work? A: Yes that should work! 
 3. Q: Why should I install this app? A: I like to inform you in the notification center to update you scripts next time I update the app. Maybe the next version  will support auto updating so you only have to update the scripts yourself once...
-4. Q: I have an other question..... :smiley:   A: See you on the forum: https://forum.athom.com/*** 
+4. Q: I have an other question..... :smiley:   A: See you on the forum: https://forum.athom.com/discussion/2086 
 5. Q: I have found a bug / a feature request!  A: See you on GitHub https://github.com/Dijker/nu.dijker.HomeyPSCLI/issues
 
  
