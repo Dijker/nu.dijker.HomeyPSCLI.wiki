@@ -1,6 +1,6 @@
 You installed HomeyPSCLI, already connected with Homey and maybe made an export of everything?
 
-`PS> Export-HomeyConfig`
+`PS> Export-HomeyConfig -ExportPath C:\Homey\Backup-0.1.9b`
 
 Now you want to restore that working flow you exported yesterday after you F*cked-up it on Homey.
 
