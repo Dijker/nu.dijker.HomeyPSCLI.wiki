@@ -6,7 +6,7 @@ Now you want to restore that working flow you exported yesterday after you F*cke
 
 Find the file of the export on your system:
 
-it is on [ExportPath]\Flows\[folders]\[FlowName]-{GUID}-{HomeyVersion}-{YYYYMMDDHHmmss}.json
+it is on [ExportPath]\Flows\\[folders]\\[FlowName]-{GUID}-{HomeyVersion}-{YYYYMMDDHHmmss}.json
 Lets Call it {FlowFilePath.json}
 
 Execute: 
