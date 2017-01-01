@@ -1,5 +1,11 @@
 # Release Notes:
 
+
+0.0.6 (20170101)
+* Various fixes and updates
+* Added new exports for Homey v1.1.x firmware
+* Added new commandlets Get-HomeyStatistics, Get-HomeyTokens 
+
 0.0.5 Various fixes and new functions (20161109) [Submitted]
 
 * Fixed bug where Export would hang / take long
