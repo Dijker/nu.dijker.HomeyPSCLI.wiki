@@ -81,6 +81,7 @@ The Creator of the App and Athom are not responsible!!
 ## Version History:
 
 0.0.1 First version created local (20161005)
+Full Release notes here: https://github.com/Dijker/nu.dijker.HomeyPSCLI/wiki/Release-Notes
 
 ## Download
 
