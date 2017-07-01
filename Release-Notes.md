@@ -1,5 +1,9 @@
 # Release Notes:
 
+0.0.10 (20170701)
+* Fix Error with creating the Flow Folders 
+* Version bumbs to update to the Alpha channel
+* Changed to new editor... (spaces removed)
 
 0.0.6 (20170101)
 * Various fixes and updates
