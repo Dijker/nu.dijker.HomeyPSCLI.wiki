@@ -1,4 +1,6 @@
 # Release Notes:
+0.1.3 (20171006)
+* Update to SDK2
 
 0.0.10 (20170701)
 * Fix Error with creating the Flow Folders 
